@@ -33,7 +33,7 @@ def test_submit_function(local_client: Client) -> None:
 
 
 def test_map_function(local_client: Client) -> None:
-    def _sum(x: int, y: int) -> int:
+    def _sum(x: int, y: int) -> int:  # pragma: no cover
         return x + y
 
     with DaskDistributedExecutor(local_client) as executor:

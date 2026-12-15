@@ -356,8 +356,8 @@ class SyntheticApp:
             tasks = [
                 engine.submit(warmup_task) for _ in range(self.warmup_tasks)
             ]
-            for task in as_completed(tasks):
-                task.result()
+            for task_ in as_completed(tasks):
+                task_.result()
             logger.log(APP_LOG_LEVEL, 'Warmup task(s) completed')
         else:
             logger.log(APP_LOG_LEVEL, 'Skipping warmup tasks')
